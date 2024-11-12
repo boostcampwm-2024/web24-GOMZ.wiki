@@ -1,31 +1,31 @@
-# [🐻 GOMZ](https://github.com/boostcampwm-2024/web24-GOMZ/wiki)
+# [🧸 GOMZ](https://github.com/boostcampwm-2024/web24-GOMZ/wiki)
 
-## 프로젝트 규칙
-- [그라운드 룰](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [협업 전략](https://foamy-rose-f4f.notion.site/7f88a272af3746e1a4ea73854617efde?pvs=74)
+## 🚀 프로젝트 규칙
+- [🌱 그라운드 룰](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [📖 협업 전략](https://foamy-rose-f4f.notion.site/7f88a272af3746e1a4ea73854617efde?pvs=74)
 
-## 프로젝트 기획
-- [상세 기획](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%EC%84%B8-%EA%B8%B0%ED%9A%8D)
-- [백로그 - 노션](https://www.notion.so/321a8a01c01a4f3db7a4174115e30348?v=137fab6ff8a781ff83b7000c8c94f13e&pvs=4)
-- [백로그 - Github](https://github.com/orgs/boostcampwm-2024/projects/3)
-- [피그마](https://www.figma.com/design/WUBVqHUPPmhxxHw2aHtOfF/GOMZ)
+## 🚀 프로젝트 기획
+- [🧸 상세 기획](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%EC%84%B8-%EA%B8%B0%ED%9A%8D)
+- [🧬 백로그 - 노션](https://www.notion.so/321a8a01c01a4f3db7a4174115e30348?v=137fab6ff8a781ff83b7000c8c94f13e&pvs=4)
+- [🧬 백로그 - Github](https://github.com/orgs/boostcampwm-2024/projects/3)
+- [🎨 피그마](https://www.figma.com/design/WUBVqHUPPmhxxHw2aHtOfF/GOMZ)
 
-## 데일리 스크럼
+## 📽 데일리 스크럼
 
-- [데일리 스크럼 캘린더](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [📆 데일리 스크럼 캘린더](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-## 그룹 회고
+## 👥 그룹 회고
 
-- [1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
-- [2주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [1️⃣ 1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [2️⃣ 2주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
-## 멘토링 일지
+## 📓 멘토링 일지
 
-- [킥오프 미팅](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
-- [1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
-- [3주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [👋🏻 킥오프 미팅](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
+- [1️⃣ 1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [3️⃣ 3주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 
-## 회의록
+## 📆 회의록
 - [🐧 팀 빌딩 및 브랜치 전략](/boostcampwm-2024/web24-GOMZ/wiki/🐧-팀-빌딩-및-브랜치-전략)
 - [🐧 주제 선정 및 템플릿 작성](/boostcampwm-2024/web24-GOMZ/wiki/🐧-주제-선정-및-템플릿-작성)
 - [🐻 프로젝트 이름 및 로고 정하기](/boostcampwm-2024/web24-GOMZ/wiki/🐻-프로젝트-이름-및-로고-정하기)
