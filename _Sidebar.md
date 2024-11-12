@@ -27,23 +27,15 @@
 
 ## 📆 회의록
 
-- 2024년 10월 28일
-  - [🐧 팀 빌딩 및 브랜치 전략](/boostcampwm-2024/web24-GOMZ/wiki/🐧-팀-빌딩-및-브랜치-전략)
-- 2024년 10월 29일
-  - [🐧 주제 선정 및 템플릿 작성](/boostcampwm-2024/web24-GOMZ/wiki/🐧-주제-선정-및-템플릿-작성)
-- 2024년 10월 30일
-  - [🐻 프로젝트 이름 및 로고 정하기](/boostcampwm-2024/web24-GOMZ/wiki/🐻-프로젝트-이름-및-로고-정하기)
-  - [🐻 기획 세부사항 정하기](/boostcampwm-2024/web24-GOMZ/wiki/🐻-기획-세부사항-정하기)
-  - [🐻 기술스택 상의](/boostcampwm-2024/web24-GOMZ/wiki/🐻-기술스택-상의)
-- 2024년 10월 31일
-  - [🐻 백로그 초안 작성](/boostcampwm-2024/web24-GOMZ/wiki/🐻-백로그-초안-작성)
-  - [🐻 깃허브 위키](/boostcampwm-2024/web24-GOMZ/wiki/🐻-깃허브-위키)
-- 2024년 11월 04일
-  - [🎐 기획 및 MVP 유지 회의](/boostcampwm-2024/web24-GOMZ/wiki/🎐-기획-및-MVP-유지-회의)
-  - [2️⃣ 스프린트 2 주간 계획](/boostcampwm-2024/web24-GOMZ/wiki/2%EF%B8%8F⃣-스프린트-2-주간-계획)
-- 2024년 11월 05일
-  - [🧭 공통 라이브러리 선택](/boostcampwm-2024/web24-GOMZ/wiki/🧭-공통-라이브러리-선택)
-- 2024년 11월 06일
-  - [🦺 이벤트 흐름도](/boostcampwm-2024/web24-GOMZ/wiki/🦺-이벤트-흐름도)
-- 2024년 11월 07일
-  - [🥅 백엔드 시그널링 서버 문서](/boostcampwm-2024/web24-GOMZ/wiki/🥅-백엔드-시그널링-서버-문서)
+- [🐧 팀 빌딩 및 브랜치 전략](/boostcampwm-2024/web24-GOMZ/wiki/🐧-팀-빌딩-및-브랜치-전략)
+- [🐧 주제 선정 및 템플릿 작성](/boostcampwm-2024/web24-GOMZ/wiki/🐧-주제-선정-및-템플릿-작성)
+- [🐻 프로젝트 이름 및 로고 정하기](/boostcampwm-2024/web24-GOMZ/wiki/🐻-프로젝트-이름-및-로고-정하기)
+- [🐻 기획 세부사항 정하기](/boostcampwm-2024/web24-GOMZ/wiki/🐻-기획-세부사항-정하기)
+- [🐻 기술스택 상의](/boostcampwm-2024/web24-GOMZ/wiki/🐻-기술스택-상의)
+- [🐻 백로그 초안 작성](/boostcampwm-2024/web24-GOMZ/wiki/🐻-백로그-초안-작성)
+- [🐻 깃허브 위키](/boostcampwm-2024/web24-GOMZ/wiki/🐻-깃허브-위키)
+- [🎐 기획 및 MVP 유지 회의](/boostcampwm-2024/web24-GOMZ/wiki/🎐-기획-및-MVP-유지-회의)
+- [2️⃣ 스프린트 2 주간 계획](/boostcampwm-2024/web24-GOMZ/wiki/2%EF%B8%8F⃣-스프린트-2-주간-계획)
+- [🧭 공통 라이브러리 선택](/boostcampwm-2024/web24-GOMZ/wiki/🧭-공통-라이브러리-선택)
+- [🦺 이벤트 흐름도](/boostcampwm-2024/web24-GOMZ/wiki/🦺-이벤트-흐름도)
+- [🥅 백엔드 시그널링 서버 문서](/boostcampwm-2024/web24-GOMZ/wiki/🥅-백엔드-시그널링-서버-문서)
