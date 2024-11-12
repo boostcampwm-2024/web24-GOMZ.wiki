@@ -1,9 +1,14 @@
 # [🐻 GOMZ](https://github.com/boostcampwm-2024/web24-GOMZ/wiki)
 
-## 팀 규칙
+## 프로젝트 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [협업 전략](https://foamy-rose-f4f.notion.site/7f88a272af3746e1a4ea73854617efde?pvs=74)
-- [디자인](https://www.figma.com/design/WUBVqHUPPmhxxHw2aHtOfF/GOMZ)
+
+## 프로젝트 기획
+- [상세 기획](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%EC%84%B8-%EA%B8%B0%ED%9A%8D)
+- [백로그 - 노션](https://www.notion.so/321a8a01c01a4f3db7a4174115e30348?v=137fab6ff8a781ff83b7000c8c94f13e&pvs=4)
+- [백로그 - Github](https://github.com/orgs/boostcampwm-2024/projects/3)
+- [피그마](https://www.figma.com/design/WUBVqHUPPmhxxHw2aHtOfF/GOMZ)
 
 ## 데일리 스크럼
 
