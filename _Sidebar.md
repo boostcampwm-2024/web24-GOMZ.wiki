@@ -46,3 +46,4 @@
 - [📝 API](/boostcampwm-2024/web24-GOMZ/wiki/📝--API)
 - [⚫ forEach는 async를 기다려주지 않는다](/boostcampwm-2024/web24-GOMZ/wiki/⚫-forEach는-async를-기다려주지-않는다)
 - [🧪 WebRTC SFU 데모](/boostcampwm-2024/web24-GOMZ/wiki/🧪-WebRTC-SFU-데모)
+- [🔑 TURN 서버 인증 방식](/boostcampwm-2024/web24-GOMZ/wiki/🔑-TURN-서버-인증-방식)
