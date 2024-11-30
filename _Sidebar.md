@@ -43,3 +43,4 @@
 ## 🐧 개발일지
 
 - [💿 Github Actions CD(자동배포)](/boostcampwm-2024/web24-GOMZ/wiki/💿-Github-Actions-CD(자동배포))
+- [📝 API](/boostcampwm-2024/web24-GOMZ/wiki/📝--API)
