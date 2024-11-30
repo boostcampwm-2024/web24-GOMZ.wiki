@@ -39,3 +39,7 @@
 - [🧭 공통 라이브러리 선택](/boostcampwm-2024/web24-GOMZ/wiki/🧭-공통-라이브러리-선택)
 - [🦺 이벤트 흐름도](/boostcampwm-2024/web24-GOMZ/wiki/🦺-이벤트-흐름도)
 - [🥅 백엔드 시그널링 서버 문서](/boostcampwm-2024/web24-GOMZ/wiki/🥅-백엔드-시그널링-서버-문서)
+
+## 🐧 개발일지
+
+- [💿 Github Actions CD(자동배포)](/boostcampwm-2024/web24-GOMZ/wiki/💿-Github-Actions-CD(자동배포))
