@@ -44,3 +44,4 @@
 
 - [💿 Github Actions CD(자동배포)](/boostcampwm-2024/web24-GOMZ/wiki/💿-Github-Actions-CD(자동배포))
 - [📝 API](/boostcampwm-2024/web24-GOMZ/wiki/📝--API)
+- [⚫ forEach는 async를 기다려주지 않는다](/boostcampwm-2024/web24-GOMZ/wiki/⚫-forEach는-async를-기다려주지-않는다)
