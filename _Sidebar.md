@@ -53,3 +53,4 @@
 - [🔑 TURN 서버 인증 방식](/boostcampwm-2024/web24-GOMZ/wiki/🔑-TURN-서버-인증-방식)
 - [🛠️ [트러블슈팅] /socket.io 경로로 지속적으로 HTTP 요청을 보내는 문제](🛠%EF%B8%8F-%5B트러블슈팅%5D-socket.io-경로로-지속적으로-HTTP-요청을-보내는-문제)
 - [📹 WebRTC 화상회의에서 카메라 상태에 따른 시스템 자원 사용량 분석](/boostcampwm-2024/web24-GOMZ/wiki/📹-WebRTC-화상회의에서-카메라-상태에-따른-시스템-자원-사용량-분석)
+- [👥 대칭 NAT에서의 WebRTC 연결 수립 과정](/boostcampwm-2024/web24-GOMZ/wiki/👥-대칭-NAT에서의-WebRTC-연결-수립-과정)
