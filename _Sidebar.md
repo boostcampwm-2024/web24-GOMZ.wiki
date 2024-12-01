@@ -27,6 +27,7 @@
 - [👋🏻 킥오프 미팅](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 - [1️⃣ 1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 - [3️⃣ 3주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [5️⃣ 5주차](/boostcampwm-2024/web24-GOMZ/wiki/5주차-멘토링-일지)
 
 ## 📆 회의록
 
