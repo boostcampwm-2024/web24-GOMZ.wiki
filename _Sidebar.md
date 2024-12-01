@@ -18,6 +18,7 @@
 
 - [1️⃣ 1주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [2️⃣ 2주차](https://github.com/boostcampwm-2024/web24-GOMZ/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [3️⃣ 3주차](/boostcampwm-2024/web24-GOMZ/wiki/3%EF%B8%8F⃣-3주차)
 
 ## 📓 멘토링 일지
 
