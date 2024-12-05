@@ -44,6 +44,7 @@
 - [🦺 이벤트 흐름도](/boostcampwm-2024/web24-GOMZ/wiki/🦺-이벤트-흐름도)
 - [🥅 백엔드 시그널링 서버 문서](/boostcampwm-2024/web24-GOMZ/wiki/🥅-백엔드-시그널링-서버-문서)
 - [🔽 스프린트 5⋅6 방향성](/boostcampwm-2024/web24-GOMZ/wiki/🔽-스프린트-5⋅6-방향성)
+- [🏅 최종 발표 준비](/boostcampwm-2024/web24-GOMZ/wiki/🏅-최종-발표-준비)
 
 ## 🐧 개발일지
 
